@@ -1,0 +1,117 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+body {
+    background: linear-gradient(to top right, rgb(118, 150, 255), rgba(178, 102, 255, 1));
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+#board {
+    width: 450px;
+    height: 450px;
+    background-color: lightblue;
+    border: 5px solid slategray;
+    border-radius: 10px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#board img {
+    width: 50px;
+    height: 50px;
+    max-width: none !important;
+    max-height: none !important;
+}
+
+#message {
+    font-size: 30px;
+}
+
+.messageLog {
+    background-color: rgba(112, 65, 159, 0.5);
+    width: 450px;
+    padding: 20px 0;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.progress-container {
+    width: 450px;
+    height: 25px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: #6ae66a;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+h1 {
+    opacity: 0;
+}
+
+#goal{
+    font-size: 20px;
+    background-color: rgba(112, 65, 159, 0.5);
+    width: 450px;
+    padding: 20px 0;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+#game {
+    transition: opacity 0.8s ease-in-out;
+    opacity: 1;
+    position: relative;
+}
+
+#game.fade-out {
+    opacity: 0;
+}
+
+#messageBox {
+    display: none;
+    transition: opacity 1s ease-in-out;
+    background-color: white;
+    color: rgba(178, 102, 255, 1);
+    height: 450px;
+    width: 450px;
+    margin: 250px auto;
+    padding: 10px 40px;
+    border-radius: 10px;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);;
+}
+
+h2 {
+    font-size: 1.5em;
+    text-align: center;
+    padding-top: 20px;
+}
+
+#message {
+    font-size: 18px;
+}
+
+#kennu {
+    text-align: right;
+}
