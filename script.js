@@ -3,7 +3,7 @@ const message = document.getElementById("message");
 const game = document.getElementById("game");
 const messageBox = document.getElementById("messageBox");
 const progressBar = document.getElementById("progressBar");
-progressBar.style.width = "90%";
+progressBar.style.width = "0%";
 
 
 var candies = ["Blue", "Orange", "Green", "Yellow", "Red", "Purple"];
